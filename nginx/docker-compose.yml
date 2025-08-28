@@ -3,7 +3,7 @@ services:
     image: nginx:latest
     container_name: nginx-web-maylin
     ports:
-      - "8081:80"   
+      - "8089:80"   
     volumes:
       - ../web:/usr/share/nginx/html:ro
     restart: unless-stopped
